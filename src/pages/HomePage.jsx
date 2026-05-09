@@ -17,11 +17,14 @@ export default function HomePage({ onNavigate }) {
 
       <div className="relative z-10 flex flex-col items-center p-4 w-full">
         {/* Title */}
+        <h6 className="text-red-800 text-xl md:text-4xl font-semibold mb-6 text-center tracking-wide drop-shadow-lg">
+          نسخة تجريبية
+        </h6>
         <h1 className="text-white text-2xl md:text-4xl font-bold mb-6 text-center tracking-wide drop-shadow-lg">
-          فجر انترناشيوال
+          فجر انترناشيونال
         </h1>
         <p className="text-white text-lg md:text-2xl mb-12 text-center font-medium opacity-90">
-          منصة متكاملة لربط المزارع بمصانع الأعمال
+          منصة متكاملة لربط المزارع بمصانع الأعلاف
         </p>
 
         {/* Cards */}
